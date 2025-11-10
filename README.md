@@ -162,5 +162,3 @@ This architecture is modular and can be extended with:
 This implementation focuses on architecture and clarity.
 For production deployment, consider adding caching, logging, monitoring, and evaluation metrics (e.g., MAP@K, Recall@K).
 
-Would you like me to also include a **FastAPI deployment README section** (showing how to wrap this recommender as an API service)?
-```
